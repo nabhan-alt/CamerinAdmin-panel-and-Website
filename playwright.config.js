@@ -35,7 +35,7 @@ export default defineConfig({
     trace: 'on',
     screenshot:'on',
     video:'on',
-    headless:false,launchOptions:{slowMo:1000}
+    headless:true
   },
 
   /* Configure projects for major browsers */
